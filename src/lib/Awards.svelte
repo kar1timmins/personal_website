@@ -70,6 +70,7 @@
       year: '2023',
       description: 'Invited as a speaker at Bitcoin Ireland, sharing insights on Bold Bitcoin Wallet\'s development journey and the future of Bitcoin technology.',
       image: '/images/bitcoin_ireland.png',
+      objectPosition: 'center 65%',
       accent: 'var(--color-accent-yellow)',
       glow: 'rgba(245,158,11,0.15)',
       tag: 'Speaker',
@@ -118,6 +119,7 @@
                 src={award.image}
                 alt="{award.title} award photo"
                 class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                style="object-position: {award.objectPosition || 'center'}"
                 loading="lazy"
                 onerror={(e) => {
                   const img = e.currentTarget;
