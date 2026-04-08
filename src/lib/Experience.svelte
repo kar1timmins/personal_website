@@ -11,15 +11,15 @@
     {
       role: 'Founder & Open Source Developer',
       company: 'Bold Bitcoin Wallet',
-      client: 'Self-founded',
+      client: 'Co-founded',
       description: 'Created and shipped Bold Bitcoin Wallet — a seedless MPC Bitcoin wallet deployed on the App Store, Google Play, and F-Droid. Handled design, engineering, and infrastructure end-to-end.',
       tags: ['Startup', 'Mobile', 'Open Source', 'Bitcoin'],
       accent: 'var(--color-accent-amber)',
     },
     {
-      role: 'Co-Founder',
+      role: 'Director',
       company: 'Liffey Founders Club',
-      client: 'Self-founded',
+      client: 'Co-founded',
       description: 'Created and shipped Liffey Founders Club — a premier startup community for founders, entrepreneurs, and investors. Handled design, engineering, and infrastructure end-to-end.',
       tags: ['Startup', 'Community', 'Networking', 'Events'],
       accent: 'var(--color-accent-purple)',
