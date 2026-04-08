@@ -35,16 +35,6 @@
           </li>
           <li>
             <a
-              href="https://github.com/kar1timmins/personal_website"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="font-sans text-sm text-[var(--color-text-secondary)] transition-colors hover:text-[var(--color-accent-green)]"
-            >
-              Website Repo ↗
-            </a>
-          </li>
-          <li>
-            <a
               href="https://buildrex.ie/"
               target="_blank"
               rel="noopener noreferrer"
