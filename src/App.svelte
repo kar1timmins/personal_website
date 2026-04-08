@@ -4,6 +4,7 @@
   import Projects from './lib/Projects.svelte';
   import Experience from './lib/Experience.svelte';
   import Education from './lib/Education.svelte';
+  import Awards from './lib/Awards.svelte';
   import Footer from './lib/Footer.svelte';
 </script>
 
@@ -38,6 +39,7 @@
   <Projects />
   <Experience />
   <Education />
+  <Awards />
 </main>
 
 <Footer />

@@ -22,7 +22,7 @@
 
     <!-- Desktop links -->
     <div class="hidden items-center gap-8 md:flex">
-      {#each [['#projects', 'Projects'], ['#experience', 'Experience'], ['#education', 'Education']] as [href, label]}
+      {#each [['#projects', 'Projects'], ['#experience', 'Experience'], ['#education', 'Education'], ['#awards', 'Awards']] as [href, label]}
         <a
           {href}
           class="font-sans text-sm text-[var(--color-text-secondary)] transition-colors hover:text-[var(--color-text-primary)]"
@@ -60,7 +60,7 @@
   {#if menuOpen}
     <div class="border-t border-[var(--color-border-mid)] bg-[var(--color-surface-0)] px-6 pb-6 pt-4 md:hidden">
       <div class="flex flex-col gap-5">
-        {#each [['#projects', 'Projects'], ['#experience', 'Experience'], ['#education', 'Education']] as [href, label]}
+        {#each [['#projects', 'Projects'], ['#experience', 'Experience'], ['#education', 'Education'], ['#awards', 'Awards']] as [href, label]}
           <a {href} class="font-sans text-base text-[var(--color-text-secondary)]" onclick={() => menuOpen = false}>{label}</a>
         {/each}
         <a
