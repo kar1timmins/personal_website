@@ -14,7 +14,7 @@
       <div class="md:col-span-5">
         <p class="mb-1 font-mono text-xs uppercase tracking-widest text-[var(--color-accent-green)]">Karl Timmins</p>
         <h2 class="mb-3 font-sans text-2xl font-black text-[var(--color-text-primary)]">
-          Software Engineer<br />&amp; Business Owner
+          Software Engineer<br />&amp; Founder
         </h2>
         <p class="font-sans text-sm text-[var(--color-text-muted)]">Dublin, Ireland</p>
       </div>
