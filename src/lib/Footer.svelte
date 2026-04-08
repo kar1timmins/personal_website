@@ -8,7 +8,7 @@
   <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[var(--color-accent-green)] to-transparent opacity-30" aria-hidden="true"></div>
 
   <div class="mx-auto max-w-6xl">
-    <div class="grid gap-12 md:grid-cols-12">
+    <div class="grid gap-8 md:gap-12 md:grid-cols-12">
 
       <!-- Identity -->
       <div class="md:col-span-5">

@@ -63,6 +63,21 @@
         label: 'Climate KIC'
       }
     },
+        {
+      id: '06',
+      title: 'Bitcoin Ireland',
+      subtitle: 'Speaker',
+      year: '2023',
+      description: 'Invited as a speaker at Bitcoin Ireland, sharing insights on Bold Bitcoin Wallet\'s development journey and the future of Bitcoin technology.',
+      image: '/images/bitcoin_ireland.png',
+      accent: 'var(--color-accent-yellow)',
+      glow: 'rgba(245,158,11,0.15)',
+      tag: 'Speaker',
+      link: {
+        href: 'https://bitcoinireland.eu/speakers',
+        label: 'Bitcoin Ireland'
+      }
+    },
   ];
 </script>
 

@@ -8,7 +8,7 @@
   <div class="pointer-events-none absolute -top-32 left-1/4 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-[var(--color-accent-green)] opacity-[0.06] blur-[120px]" aria-hidden="true"></div>
   <div class="pointer-events-none absolute bottom-0 right-1/4 h-[400px] w-[400px] translate-x-1/2 rounded-full bg-[var(--color-accent-blue)] opacity-[0.06] blur-[100px]" aria-hidden="true"></div>
 
-  <div class="relative mx-auto grid max-w-6xl items-center gap-16 md:grid-cols-2">
+  <div class="relative mx-auto grid max-w-6xl items-center gap-10 md:gap-16 md:grid-cols-2">
 
     <!-- Left: text -->
     <div class="flex flex-col gap-6">
@@ -58,7 +58,7 @@
     <!-- Right: profile image + terminal card -->
     <div class="flex flex-col items-center gap-6 md:items-end">
       <!-- Profile image block -->
-      <div class="relative w-64 md:w-72">
+      <div class="relative w-56 sm:w-64 md:w-72">
         <div class="absolute -inset-px rounded-2xl bg-gradient-to-br from-[var(--color-accent-green)] via-[var(--color-accent-blue)] to-[var(--color-accent-purple)] opacity-30 blur-sm"></div>
         <div class="relative overflow-hidden rounded-3xl border border-[var(--color-border-mid)] bg-[var(--color-surface-2)] shadow-[0_24px_60px_-40px_rgba(0,0,0,0.45)]">
           <img

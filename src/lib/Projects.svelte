@@ -91,9 +91,9 @@
     </div>
 
     <!-- ── SHOWCASED PROJECTS (with browser mockup) ── -->
-    <div class="mb-12 flex flex-col gap-24">
+    <div class="mb-12 flex flex-col gap-14 md:gap-24">
       {#each showcased as project, i}
-        <article class="group relative grid items-center gap-10 md:grid-cols-12" aria-label={project.title}>
+        <article class="group relative grid items-center gap-6 md:gap-10 md:grid-cols-12" aria-label={project.title}>
 
           <!-- Browser mockup — alternates left/right -->
           <div
@@ -116,7 +116,7 @@
                 <div class="browser-address">{project.displayUrl}</div>
               </div>
               <!-- Iframe viewport -->
-              <div class="browser-viewport bg-[var(--color-surface-1)]" style="height: 340px;">
+              <div class="browser-viewport bg-[var(--color-surface-1)] h-[220px] sm:h-[280px] md:h-[340px]">
                 {#if project.screenshot}
                   <img
                     src={project.screenshot}

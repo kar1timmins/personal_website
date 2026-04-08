@@ -42,7 +42,7 @@
     <div class="flex flex-col gap-6">
       {#each experiences as exp}
         <article
-          class="group relative overflow-hidden rounded-2xl border border-[var(--color-border-mid)] bg-[var(--color-surface-1)] p-8 transition-all duration-300 hover:border-[rgba(255,255,255,0.1)] hover:bg-[var(--color-surface-2)]"
+          class="group relative overflow-hidden rounded-2xl border border-[var(--color-border-mid)] bg-[var(--color-surface-1)] p-5 md:p-8 transition-all duration-300 hover:border-[rgba(255,255,255,0.1)] hover:bg-[var(--color-surface-2)]"
         >
           <!-- Left accent line that grows on hover -->
           <div
