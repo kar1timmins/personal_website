@@ -1,0 +1,2 @@
+Replace this directory's profile-scanned.jpg with your actual photo.
+The CSS will apply grayscale + high contrast photocopy filters automatically.
