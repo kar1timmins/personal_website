@@ -21,8 +21,7 @@
       <h1 class="font-sans text-5xl font-black leading-[1.05] tracking-tight text-[var(--color-text-primary)] md:text-6xl lg:text-7xl">
         Software<br />
         <span class="gradient-text-green">Engineer</span><br />
-        <span class="text-[var(--color-text-secondary)]">&amp; Business</span><br />
-        <span class="gradient-text-blue">Owner</span>
+        <span class="text-[var(--color-text-secondary)]">&amp; Founder</span><br />
       </h1>
 
       <p class="max-w-md font-sans text-base leading-relaxed text-[var(--color-text-secondary)]">
