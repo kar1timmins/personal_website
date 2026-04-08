@@ -88,7 +88,7 @@
         <p class="text-[var(--color-text-muted)]"><span class="text-[var(--color-accent-green)]">$</span> whoami</p>
         <p class="text-[var(--color-text-secondary)]">Karl Timmins</p>
         <p class="text-[var(--color-text-muted)]"><span class="text-[var(--color-accent-green)]">$</span> role</p>
-        <p class="text-[var(--color-text-secondary)]">SWE @ Accenture / Google T&S</p>
+        <p class="text-[var(--color-text-secondary)]">SWE @ Accenture</p>
         <p class="text-[var(--color-text-muted)]"><span class="text-[var(--color-accent-green)]">$</span> business</p>
         <p class="text-[var(--color-accent-blue)]">boldbitcoinwallet.com, liffeyfoundersclub.com<span class="inline-block h-3.5 w-0.5 animate-blink bg-[var(--color-accent-green)] align-middle ml-0.5"></span></p>
       </div>
